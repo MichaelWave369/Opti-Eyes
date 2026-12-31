@@ -10,6 +10,7 @@
   <script type="module" src="./src/app.mjs"></script>
   <script type="module" src="./src/hardware-studio.mjs"></script>
   <script type="module" src="./src/component-studio.mjs"></script>
+  <script type="module" src="./src/synthetic-display-entry.mjs"></script>
   <script type="module" src="./src/bench-studio.mjs"></script>
   <script type="module" src="./src/architecture-studio.mjs"></script>
 </head>
@@ -230,6 +231,16 @@
       </div>
     </article>
   </div>
+        <details id="synthetic-display-panel" class="hw-panel ce-gate-panel" aria-label="Invented synthetic display">
+          <summary>Invented synthetic display (read only)</summary>
+          <p>Optional local JSON example. Abstract credits and illustrative joules are not measured device data, not permission, and never affect existing controls.</p>
+          <label for="synthetic-display-file">Choose invented example JSON</label>
+          <input id="synthetic-display-file" data-display-file type="file" accept=".json,application/json">
+          <button type="button" data-display-clear>Clear display</button>
+          <p data-display-status role="status" aria-live="polite">No invented example loaded. Authority: none.</p>
+          <pre data-display-output style="white-space:pre-wrap;overflow-wrap:anywhere" aria-label="Read-only invented budget and status"></pre>
+        </details>
+
   <article class="hw-panel ce-gate-panel">
     <div><p class="eyebrow">07 / EVIDENCE REGISTER</p><h2>What we still need to measure</h2>
       <p>Every category remains unverified until actual component datasheets and independently collected bench results are attached. Arithmetic isn't a safety certificate.</p>
